@@ -1,67 +1,34 @@
 # SQL Fundamentals
 
-A collection of SQL scripts covering core concepts, from basic queries to more advanced techniques. Each file focuses on one topic, with commented examples you can run and modify.
+This repository contains SQL scripts covering fundamental and intermediate SQL concepts. Each script focuses on a specific topic, with practical examples and comments to help understand how SQL queries work and how they can be applied in data analysis and database management.
 
 ## Topics Covered
 
-### Querying Basics
-| Topic | What it covers |
-|-------|----------------|
-| **SELECT statements** | Retrieving columns and rows from tables |
-| **WHERE statements** | Filtering rows with conditions, operators, and pattern matching |
-| **LIMIT and ALIAS** | Restricting result size and renaming columns/tables for readability |
-| **GROUP BY and ORDER BY** | Aggregating data and sorting results |
-| **HAVING vs WHERE** | Filtering rows before grouping vs filtering groups after aggregation |
-| **CASE statements** | Conditional logic inside queries |
+- **Querying Basics:** SELECT, WHERE, LIMIT, ALIAS, GROUP BY, ORDER BY, HAVING and CASE statements.
+- **Combining Data:** INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN, UNION and UNION ALL.
+- **Advanced SQL:** Subqueries, Common Table Expressions (CTEs) and temporary tables.
+- **SQL Functions:** String functions for cleaning, transforming and manipulating data.
+- **Database Programming:** Stored procedures and triggers.
 
-### Combining Data
-| Topic | What it covers |
-|-------|----------------|
-| **JOINS** | Combining tables with INNER, LEFT, RIGHT, and FULL joins |
-| **UNIONS** | Stacking results of multiple queries with UNION and UNION ALL |
-| **subqueries** | Queries nested inside other queries |
-| **CTEs** | Common Table Expressions for cleaner, reusable query logic |
+## Learning Progress
 
-### Advanced and Database Programming
-| Topic | What it covers |
-|-------|----------------|
-| **STRING** | String functions for cleaning and manipulating text |
-| **TEMP TABLES** | Temporary tables for storing intermediate results |
-| **STORED PROCEDURES** | Saving and reusing blocks of SQL logic |
-| **TRIGGERS** | Automatically running SQL in response to table events |
+The scripts are organized progressively, starting with basic SQL queries and moving towards more advanced concepts. Each topic includes examples that can be executed and modified for practice.
 
-## Suggested Learning Order
+## How to Use
 
-1. SELECT statements
-2. WHERE statements
-3. LIMIT and ALIAS
-4. GROUP BY and ORDER BY
-5. HAVING vs WHERE
-6. CASE statements
-7. JOINS
-8. UNIONS
-9. STRING functions
-10. Subqueries
-11. CTEs
-12. Temp tables
-13. Stored procedures
-14. Triggers
-
-## How to Use This Repo
-
-1. Clone the repository:
+1. Clone this repository:
    ```bash
    git clone https://github.com/<your-username>/<repo-name>.git
    ```
-2. Open any `.sql` file in your SQL client (MySQL Workbench, SQL Server Management Studio, DBeaver, etc.).
-3. Run the queries against your own practice database and experiment with changes.
+2. Open the `.sql` files using a SQL client such as MySQL Workbench, DBeaver or SQL Server Management Studio.
+3. Connect to a practice database and execute the scripts.
+4. Modify the queries to explore different SQL operations and improve your understanding.
 
-## Notes
+## Note
 
-- Syntax can differ slightly between database systems (MySQL, SQL Server, PostgreSQL). Where it matters, files note which dialect the example uses.
-- Examples are for learning and practice.
+SQL syntax may vary across database management systems such as MySQL, SQL Server and PostgreSQL. Any dialect-specific syntax is indicated where necessary.
 
 ## Author
 
-**Maureen Ndinda**
-BSc Data Science and Analytics, JKUAT
+**Maureen Ndinda**  
+BSc Data Science and Analytics | JKUAT
